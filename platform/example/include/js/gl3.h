@@ -353,7 +353,7 @@ typedef khronos_uint8_t GLubyte;
 #define GL_INVALID_FRAMEBUFFER_OPERATION  0x0506
 
 // NOTE: non standard
-// GLES doesn't have glProvokingVertex extension this is based on angle
+// GLES doesn't have glProvokingVertex extension this is based on angle/desktop gl
 #define GL_FIRST_VERTEX_CONVENTION        0x8E4D
 #define GL_LAST_VERTEX_CONVENTION         0x8E4E
 #define GL_PROVOKING_VERTEX               0x8E4F
